@@ -1,0 +1,4 @@
+2026-03-30 21:02:22 - Arguments: Namespace(method='cgs_net', resume=True, pretrained_model_path=None, batch_size=4, patch_size=128, end_epoch=5000, init_lr=0.0002, val_freq=500, data_dir='E:\\kaggle_project\\whu_dataset_compare\\LongKou\\dataset', exp_root='./exp', gpu_id='0')
+2026-03-30 21:04:07 - Iter:500, PSNR:29.1349, RMSE:0.037632
+2026-03-30 21:05:42 - Iter:1000, PSNR:31.3263, RMSE:0.028993
+2026-03-30 21:07:18 - Iter:1500, PSNR:29.9275, RMSE:0.033475
